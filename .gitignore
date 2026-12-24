@@ -1,0 +1,15 @@
+# build output
+/build/
+/out/
+.vs/
+*.obj
+*.pdb
+
+# personal: settings, battery record, backups, notes about one PC
+/dist/
+/backup/
+/docs/LOG.md
+*.ini
+*.ini.bak
+*.csv
+*.csv.old
